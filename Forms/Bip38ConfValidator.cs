@@ -34,6 +34,7 @@ using Org.BouncyCastle.Math.EC;
 using Org.BouncyCastle.Math;
 using CryptSharp.Utility;
 using Casascius.Bitcoin;
+using SCrypt = CryptSharp.Utility.SCrypt;
 
 namespace BtcAddress.Forms {
     public partial class Bip38ConfValidator : Form {

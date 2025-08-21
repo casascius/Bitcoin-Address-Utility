@@ -12,6 +12,7 @@ using Org.BouncyCastle.Security;
 using Org.BouncyCastle.Math.EC;
 using Org.BouncyCastle.Math;
 using CryptSharp.Utility;
+using SCrypt = CryptSharp.Utility.SCrypt;
 
 namespace Casascius.Bitcoin {
     public class Bip38Confirmation : Bip38Base {

@@ -32,6 +32,7 @@ using Org.BouncyCastle.Security;
 using Org.BouncyCastle.Math.EC;
 using CryptSharp.Utility;
 using Org.BouncyCastle.Math;
+using SCrypt = CryptSharp.Utility.SCrypt;
 
 
 namespace Casascius.Bitcoin {
