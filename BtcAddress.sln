@@ -23,6 +23,8 @@ Global
 		{181BD377-3659-411E-95D4-38CE93D0C974}.Release|Mixed Platforms.Build.0 = Release|x86
 		{181BD377-3659-411E-95D4-38CE93D0C974}.Release|x86.ActiveCfg = Release|x86
 		{181BD377-3659-411E-95D4-38CE93D0C974}.Release|x86.Build.0 = Release|x86
+		{181BD377-3659-411E-95D4-38CE93D0C974}.Debug|Any CPU.Build.0 = Debug|x86
+		{181BD377-3659-411E-95D4-38CE93D0C974}.Release|Any CPU.Build.0 = Release|x86
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
